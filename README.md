@@ -1,10 +1,10 @@
-# f28hs-2022-23-cwk2-sys
+# f28hs-2023-24-cwk2-sys
 
 Coursework 2 in F28HS "Hardware-Software Interface" on Systems Programming in C and ARM Assembler
 
-The [CW specification is here](http://www.macs.hw.ac.uk/~hwloidl/Courses/F28HS/Coursework_F28HS_CW2_2023.pdf)
+The [CW specification is here](http://www.macs.hw.ac.uk/~hwloidl/Courses/F28HS/Coursework_F28HS_CW2_2024.pdf)
 
-Use [this link](https://docs.google.com/spreadsheets/d/1MMBCydDlHNhF7g4ZgSZD5w9F9BvCjM36NbdvMniP3lc/edit?usp=sharing) to **sign-up as a pair** for this pair project.
+Use Canvas groups (People -> Groups) to **sign-up as a pair** for this pair project.
 
 Links:
 - You can use any machine with an installation of the `gcc` C compiler for running the C code of the game logic
